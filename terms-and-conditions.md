@@ -1,6 +1,6 @@
 # Terms and Conditions for DoodleUp
 
-**Last updated: 9 August 2026** · **Effective: 28 August 2026**
+**Last updated: 25 August 2026** · **Effective: 28 August 2026**
 
 **These Terms are a binding agreement between you and us. By creating an account or using DoodleUp,
 you accept them.** If you do not accept them, do not use the App.
@@ -137,21 +137,30 @@ limit at any time.
 
 ## 8. Payments
 
-> **⚠️ DoodleUp Pro is not available for purchase. Nothing in the App charges you. The subscription
-> screen is a preview of a planned feature — no payment is taken and no price is payable.**
-
-When paid subscriptions launch:
+**DoodleUp Plus** is an optional paid subscription. DoodleUp remains fully usable without it — Plus
+lifts the daily submission limit. We may add further Plus benefits over time; anything not yet
+available is described in the App as upcoming, and is not part of what you are paying for today.
 
 - All purchases go through **Google Play Billing**. We never see or store your card details.
-- Prices are shown before purchase. Subscriptions **renew automatically** until you cancel through
-  Google Play; cancellation takes effect at the end of the current billing period and you keep access
-  until then.
+- **The price, billing period and any free trial are shown on the subscription screen before you
+  buy**, in your local currency. Prices are set per country and can differ from those shown in
+  other countries.
+- Subscriptions **renew automatically** at the then-current price until you cancel through Google
+  Play. Cancellation takes effect at the end of the current billing period and you keep Plus until
+  then — cancelling does not end your access immediately, and does not refund the current period.
+- **Where a free trial is offered, it converts to a paid subscription automatically when it ends**
+  unless you cancel before that. Cancel during the trial and you are not charged.
+- **To cancel:** in the Google Play app, Menu → Payments & subscriptions → Subscriptions; or tap
+  **Settings → Manage subscription** in DoodleUp, which takes you to the same place.
 - **Refunds** follow Google Play's refund policy and any non-waivable rights under your local consumer
   law. We do not process refunds directly.
+- Some payment methods, including UPI and net banking, are confirmed by Google after a delay. Plus
+  activates on its own once Google confirms the payment, which can take up to a few days. You do not
+  need to buy again while a payment is pending.
+- If you sign in on a different device or reinstall, use **Restore purchases** on the subscription
+  screen or in Settings to re-link an active subscription to your account.
 - We may change prices or benefits, with reasonable notice before a change affects an existing
   subscription, and you may cancel first.
-
-We will update these Terms before enabling any charge.
 
 ---
 

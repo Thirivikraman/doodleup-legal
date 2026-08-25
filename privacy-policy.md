@@ -1,6 +1,6 @@
 # Privacy Policy for DoodleUp
 
-**Last updated: 9 August 2026** · **Effective: 28 August 2026**
+**Last updated: 25 August 2026** · **Effective: 28 August 2026**
 
 ---
 
@@ -50,11 +50,19 @@ scoring and stored against your account.
 subscription status, and a record of each submission (time, challenge, whether it was accepted, the
 score, the feedback generated, and the AI model used).
 
+**Subscription and purchase data.** If you subscribe to DoodleUp Plus, we receive a record of the
+purchase from Google Play and our subscription provider: which plan you bought, when it started, when
+it renews or expires, whether you are in a free trial, and whether it is currently active. We use this
+only to decide whether your account has Plus access.
+
 **Technical data.** Our host automatically logs your IP address, timestamps and basic device
-information for security and reliability. We do not use it to identify or track you.
+information for security and reliability. We do not use it to identify or track you. Our subscription
+provider likewise receives your IP address and basic device information when it validates a purchase,
+and uses your IP to determine which country you bought in.
 
 **We do not collect** your location, contacts, calendar, microphone audio, health data, payment
-details, or your device's advertising ID.
+details, or your device's advertising ID. **We never receive your card, bank or UPI details** —
+Google Play handles payment end to end.
 
 ---
 
@@ -62,8 +70,8 @@ details, or your device's advertising ID.
 
 We use your data to: run your account; serve challenges; score your drawings and generate feedback;
 track points, streaks and completed challenges; display the leaderboard; enforce daily limits and
-prevent abuse; investigate misuse and security incidents; answer your support requests; and comply
-with the law.
+prevent abuse; manage your subscription and confirm whether Plus is active; investigate misuse and
+security incidents; answer your support requests; and comply with the law.
 
 **We do not sell your data, share it for advertising, or use it for profiling.**
 
@@ -83,8 +91,13 @@ We share data only with the providers below, who process it on our behalf under 
 **Supabase Inc.** — database, storage, authentication and server functions, hosted in
 Singapore (ap-southeast-1). https://supabase.com/privacy
 
-**Google LLC** — sign-in, and the Gemini API that scores your drawings.
-https://policies.google.com/privacy
+**Google LLC** — sign-in, Google Play Billing for subscription payments, and the Gemini API that
+scores your drawings. https://policies.google.com/privacy
+
+**RevenueCat, Inc.** (United States) — manages subscriptions and validates purchases with Google
+Play on our behalf. To do that it receives **your account identifier**, your purchase receipts and
+subscription status, and your IP address and basic device information. It does not receive your name,
+your email address or your drawings. https://www.revenuecat.com/privacy
 
 To score a drawing we send **the photograph, the reference image and our grading instructions** to
 the Gemini API. We do not send your name, email or account identifier.
