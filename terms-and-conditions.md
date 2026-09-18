@@ -1,6 +1,6 @@
 # Terms and Conditions for DoodleUp
 
-**Last updated: 25 August 2026** · **Effective: 28 August 2026**
+**Last updated: 18 September 2026** · **Effective: 18 September 2026**
 
 **These Terms are a binding agreement between you and us. By creating an account or using DoodleUp,
 you accept them.** If you do not accept them, do not use the App.
@@ -52,8 +52,8 @@ had a DoodleUp account terminated for breach of these Terms.
 You sign in with Google. Keep your Google account secure — you are responsible for everything done
 through yours. Contact us (section 1) if it is used without your permission.
 
-**One person, one account.** Do not create extra accounts to bypass daily limits or gain leaderboard
-advantage, and do not impersonate anyone.
+**One person, one account.** Do not create extra accounts to bypass the submission limits in section
+7 or gain leaderboard advantage, and do not impersonate anyone.
 
 ---
 
@@ -64,7 +64,7 @@ on a device you control, for your own non-commercial use.
 
 **You must not:** copy, modify, reverse-engineer, decompile or disassemble the App; extract the
 reference artwork or our grading instructions for use outside it; access our servers or APIs other
-than through the App; circumvent daily limits, subscription gating or any other technical
+than through the App; circumvent the submission limits, subscription gating or any other technical
 restriction; use bots or scrapers; or resell or commercially exploit the App.
 
 ---
@@ -130,16 +130,32 @@ when scoring changes. **We are not liable for any loss of points, streaks or ran
 **The leaderboard** shows your first name, profile picture, points and rank to all other users. To be
 removed, contact us (section 1).
 
-**Daily limits.** Free accounts may submit a limited number of drawings per day. We may change that
-limit at any time.
+**Submission limits.** How much you can submit is capped in two separate ways:
+
+- **A weekly quota.** Free accounts may submit **5 accepted drawings per week**. DoodleUp Plus
+  accounts may submit **25**. Only drawings the App accepts count against it — a photo rejected as
+  unreadable, or as not a drawing of the reference, does not use up your quota. The quota resets
+  every **Monday at 00:00 UTC**, and the App shows how many submissions you have left.
+- **A daily attempt cap.** Every account, free or Plus, may make at most **15 submission attempts per
+  calendar day (UTC)**. This cap counts *every* attempt, accepted or not, because each one costs us
+  an AI scoring call. It is an abuse and cost control, not part of what Plus buys.
+
+We may change either limit at any time. Where a change would reduce what a paying Plus subscriber
+already gets, section 8 applies.
 
 ---
 
 ## 8. Payments
 
-**DoodleUp Plus** is an optional paid subscription. DoodleUp remains fully usable without it — Plus
-lifts the daily submission limit. We may add further Plus benefits over time; anything not yet
-available is described in the App as upcoming, and is not part of what you are paying for today.
+**DoodleUp Plus** is an optional paid subscription. DoodleUp remains fully usable without it. What
+Plus gives you today is:
+
+- **A higher weekly submission quota** — 25 accepted drawings per week instead of 5 (section 7); and
+- **Plus-only reference drawings** — a set of designs that free accounts are not served.
+
+The daily attempt cap in section 7 applies to Plus accounts as well. We may add further Plus benefits
+over time; anything not yet available is described in the App as upcoming, and is not part of what
+you are paying for today.
 
 - All purchases go through **Google Play Billing**. We never see or store your card details.
 - **The price, billing period and any free trial are shown on the subscription screen before you
@@ -169,8 +185,9 @@ available is described in the App as upcoming, and is not part of what you are p
 DoodleUp is provided **"as is" and "as available"**. We do not promise it will be uninterrupted,
 error-free or available at any given time.
 
-We may at any time change, suspend or discontinue the App or any feature; change the artwork,
-difficulty tiers, scoring model or point system; or impose new limits. If we discontinue the App we
+We may at any time change, suspend or discontinue the App or any feature; change the artwork, which
+drawings are free and which are Plus-only, the scoring model or the point system; or impose new
+limits. If we discontinue the App we
 will give reasonable notice where practicable and a chance to request your data. This is an early
 version and features may change substantially.
 

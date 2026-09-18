@@ -1,6 +1,6 @@
 # Privacy Policy for DoodleUp
 
-**Last updated: 25 August 2026** · **Effective: 28 August 2026**
+**Last updated: 18 September 2026** · **Effective: 18 September 2026**
 
 ---
 
@@ -46,9 +46,10 @@ Google profile picture, and a unique account identifier. We never receive your p
 on your device — which strips camera metadata such as GPS location — then sent to our server for
 scoring and stored against your account.
 
-**Your progress:** points, streak, last submission date, best score per challenge, difficulty level,
-subscription status, and a record of each submission (time, challenge, whether it was accepted, the
-score, the feedback generated, and the AI model used).
+**Your progress:** points, streak, last submission date, best score per challenge, subscription
+status, and a record of each submission (time, challenge, whether it was accepted, the score, the
+feedback generated, and the AI model used). We count those submission records to apply the weekly
+quota and daily attempt cap described in section 7 of our Terms.
 
 **Subscription and purchase data.** If you subscribe to DoodleUp Plus, we receive a record of the
 purchase from Google Play and our subscription provider: which plan you bought, when it started, when
@@ -69,8 +70,8 @@ Google Play handles payment end to end.
 ## 4. How and why we use it
 
 We use your data to: run your account; serve challenges; score your drawings and generate feedback;
-track points, streaks and completed challenges; display the leaderboard; enforce daily limits and
-prevent abuse; manage your subscription and confirm whether Plus is active; investigate misuse and
+track points, streaks and completed challenges; display the leaderboard; enforce the submission
+limits and prevent abuse; manage your subscription and confirm whether Plus is active; investigate misuse and
 security incidents; answer your support requests; and comply with the law.
 
 **We do not sell your data, share it for advertising, or use it for profiling.**
