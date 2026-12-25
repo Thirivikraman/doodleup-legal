@@ -1,6 +1,6 @@
 # Terms and Conditions for DoodleUp
 
-**Last updated: 18 September 2026** · **Effective: 18 September 2026**
+**Last updated: 25 December 2026** · **Effective: 25 December 2026**
 
 **These Terms are a binding agreement between you and us. By creating an account or using DoodleUp,
 you accept them.** If you do not accept them, do not use the App.
@@ -130,17 +130,12 @@ when scoring changes. **We are not liable for any loss of points, streaks or ran
 **The leaderboard** shows your first name, profile picture, points and rank to all other users. To be
 removed, contact us (section 1).
 
-**Submission limits.** How much you can submit is capped in two separate ways:
+**Weekly submission quota.** Free accounts get **20 submissions per week** and DoodleUp Plus
+accounts get **60**. Submissions that use AI scoring count whether the drawing is accepted or
+rejected. Requests that fail without using AI scoring leave your quota as it was. The quota resets
+every **Monday at 00:00 UTC**, and the App shows how many submissions you have left.
 
-- **A weekly quota.** Free accounts may submit **5 accepted drawings per week**. DoodleUp Plus
-  accounts may submit **25**. Only drawings the App accepts count against it — a photo rejected as
-  unreadable, or as not a drawing of the reference, does not use up your quota. The quota resets
-  every **Monday at 00:00 UTC**, and the App shows how many submissions you have left.
-- **A daily attempt cap.** Every account, free or Plus, may make at most **15 submission attempts per
-  calendar day (UTC)**. This cap counts *every* attempt, accepted or not, because each one costs us
-  an AI scoring call. It is an abuse and cost control, not part of what Plus buys.
-
-We may change either limit at any time. Where a change would reduce what a paying Plus subscriber
+We may change the limit at any time. Where a change would reduce what a paying Plus subscriber
 already gets, section 8 applies.
 
 ---
@@ -150,12 +145,11 @@ already gets, section 8 applies.
 **DoodleUp Plus** is an optional paid subscription. DoodleUp remains fully usable without it. What
 Plus gives you today is:
 
-- **A higher weekly submission quota** — 25 accepted drawings per week instead of 5 (section 7); and
+- **A higher weekly submission quota** of 60 instead of 20 (section 7).
 - **Plus-only reference drawings** — a set of designs that free accounts are not served.
 
-The daily attempt cap in section 7 applies to Plus accounts as well. We may add further Plus benefits
-over time; anything not yet available is described in the App as upcoming, and is not part of what
-you are paying for today.
+We may add further Plus benefits over time. The App labels future benefits as upcoming. Your
+subscription covers the benefits available today.
 
 - All purchases go through **Google Play Billing**. We never see or store your card details.
 - **The price, billing period and any free trial are shown on the subscription screen before you
